@@ -1,0 +1,104 @@
+body{
+    margin:0;
+    justify-content: center;
+    min-height : 100vh;
+    display:flex;
+    align-items: center;
+    background-color:rgb(32, 32, 32);
+}
+#countercontainer {
+    border:2px solid black;
+    width:600px;
+    height:400px;
+    margin:auto;
+    border-radius:15px;
+    background-color:rgb(207, 207, 207);
+    box-shadow: 1px 1px 20px 1px rgba(252, 253, 252, 0.75);
+}
+#countercontainer:hover{
+    background-color:white;
+}
+#countercontainer h1{
+    color:black;
+    text-align:center;
+    margin-bottom:60px;
+    margin-top:10px;
+    font-size:44px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    
+}
+#countercontainer input{
+    text-align:center;
+    margin-left:177px;
+    width:180px;
+    padding:40px; 
+    height:10px;
+    margin-top:-100px;
+    margin-bottom:20px;
+    border:none;
+    background-color:rgb(231, 237, 237);
+    border-radius:10px;
+    font-size:60px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#decrement{
+    padding:18px;
+    width:200px;
+    margin-top:15px;
+    margin-left:30px;
+    border:none;
+    border-radius:10px;
+    background-color:rgb(255, 0, 0);
+    color:white;
+    font-size:27px;
+    font-weight: bold;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-shadow: 1px 1px 20px 1px rgba(255, 38, 0, 0.75);
+}
+#decrement:hover{
+    background-color:rgb(208, 10, 10);
+}
+#decrement:active{
+    transform:scale(1.07);
+}
+#increment{
+    padding:18px;
+    width:200px;
+    margin-top:15px;
+    margin-left:127px;
+    border:none;
+    border-radius:10px;
+    background-color:rgb(0, 255, 68);
+    color:white;
+    font-size:27px;
+    font-weight: bold;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-shadow: 1px 1px 20px 1px rgba(17, 243, 17, 0.75);
+}
+#increment:hover{
+    background-color:rgb(6, 163, 51);
+}
+#increment:active{
+    transform:scale(1.07);
+}
+#reset{
+    padding:24px;
+    width:200px;
+    margin-left:195px;
+    margin-top:28px;
+    border-radius:10px;
+    border:none;
+    background-color:blue;
+    color:white;
+    font-size:27px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-shadow: 1px 1px 20px 1px rgba(13, 24, 226, 0.75);
+    font-weight: bold;
+    
+}
+#reset:hover{
+    background-color:rgb(40, 5, 164);
+}
+#reset:active{
+    transform:scale(1.07);
+}
